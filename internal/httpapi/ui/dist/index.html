@@ -1,0 +1,28 @@
+
+  <!DOCTYPE html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Cavitate</title>
+      <link rel="icon" type="image/png" href="/assets/cavitate_logo-_f2_AWGW.png" />
+      <script>
+        // Resolve the saved preference before styles/app startup to avoid a theme flash.
+        (() => {
+          let preference = 'system';
+          try { preference = localStorage.getItem('mcpbox-theme') || 'system'; } catch {}
+          const dark = preference === 'dark' || (preference !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.classList.add(dark ? 'dark' : 'light');
+          document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
+        })();
+      </script>
+      <style>html, body { height: 100%; margin: 0; } #root { height: 100%; }</style>
+      <script type="module" crossorigin src="/assets/index-C6XficWs.js"></script>
+      <link rel="stylesheet" crossorigin href="/assets/index-Ylvus2Nj.css">
+    </head>
+
+    <body>
+      <div id="root"></div>
+    </body>
+  </html>
+  

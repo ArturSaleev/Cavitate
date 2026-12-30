@@ -1,0 +1,4 @@
+[
+  {"id":"telegram","name":"Telegram","description":{"en":"Receive messages and reply automatically.","ru":"Приём сообщений и автоматические ответы."}},
+  {"id":"http","name":"HTTP","description":{"en":"Register an HTTP action for an external plugin or CRM.","ru":"Действие внешнего HTTP-плагина или CRM."}}
+]

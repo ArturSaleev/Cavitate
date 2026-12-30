@@ -1,0 +1,67 @@
+# IDE / editor
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# Frontend dependencies
+node_modules/
+
+# Build caches
+.gocache/
+dist/
+
+# Embedded frontend build output must stay tracked
+!/internal/httpapi/ui/dist/
+!/internal/httpapi/ui/dist/**
+
+# Local runtime data
+/projects/
+/backups/
+/.cavitate-dev/
+.mcpboxpro/
+.cavitate-model-key
+package_store/
+skill_store/
+knowledge_base/
+release/
+mcpbox.db
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.log
+*.tmp
+*.bak
+.env
+.env.*
+
+# Local build artifacts
+/Cavitate
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+coverage.out
+
+# Python validation cache
+__pycache__/
+
+# Local HTML snapshots used by the Skills catalog parser
+catalog/skills-pages/
+
+# Local credentials, backups and IDE metadata
+*.iml
+*.pem
+*.p12
+*.pfx
+*.key
+*.bundle
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+/mcpbox
+/MCPBox

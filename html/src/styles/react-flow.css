@@ -1,0 +1,74 @@
+/* Use Cavitate's theme in both graph editors, including expanded views. */
+.react-flow.cavitate-flow {
+  --xy-controls-button-background-color: var(--card);
+  --xy-controls-button-background-color-hover: var(--accent);
+  --xy-controls-button-color: var(--foreground);
+  --xy-controls-button-color-hover: var(--accent-foreground);
+  --xy-controls-button-border-color: var(--border);
+  --xy-controls-box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+  --xy-attribution-background-color: var(--card);
+  --xy-edge-label-background-color: var(--card);
+  --xy-edge-label-color: var(--foreground);
+  --xy-edge-stroke: var(--muted-foreground);
+  --xy-edge-stroke-selected: var(--brand-solid);
+  --xy-connectionline-stroke: var(--muted-foreground);
+  --xy-handle-background-color: var(--foreground);
+  --xy-handle-border-color: var(--card);
+}
+
+.cavitate-flow .react-flow__controls {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.cavitate-flow .react-flow__controls-button {
+  width: 32px;
+  height: 32px;
+}
+
+.cavitate-flow .react-flow__controls-button:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: -3px;
+}
+
+.cavitate-flow .react-flow__attribution {
+  border-top: 1px solid var(--border);
+  border-left: 1px solid var(--border);
+  border-top-left-radius: 8px;
+  padding: 3px 8px;
+}
+
+.cavitate-flow .react-flow__attribution a {
+  color: var(--muted-foreground);
+  font-weight: 500;
+}
+
+.cavitate-flow .react-flow__attribution a:hover {
+  color: var(--foreground);
+  text-decoration: underline;
+}
+
+.cavitate-flow .react-flow__attribution a:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+/* Selection follows the active agent, including after a canvas click. */
+.cavitate-agent-flow .react-flow__node.agent-node-selected {
+  border-color: var(--brand-solid);
+  outline: 2px solid var(--brand-solid);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--brand-solid) 15%, transparent);
+}
+
+/* React Flow's native moving dashes indicate work on the target agent. */
+.cavitate-agent-flow .react-flow__edge.agent-edge-running .react-flow__edge-path {
+  animation-duration: 1s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cavitate-agent-flow .react-flow__edge.animated .react-flow__edge-path {
+    animation: none;
+  }
+}
