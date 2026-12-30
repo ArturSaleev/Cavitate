@@ -2,15 +2,18 @@
 
 [Русский](README-ru.md) · [Documentation](docs/website/en/README.md)
 
-Cavitate is a self-hosted workspace for AI agents and MCP integrations. It runs as a single Go executable with a built-in web interface. Each project has its own agents and a single MCP endpoint for external clients.
+**Cavitate is a self-hosted workspace for building and running teams of AI agents.** It runs on your computer or server as a single Go executable with a built-in web interface.
+
+Ask the main agent what might break if you change a function. It can send one subagent to find call sites and another to check the proposed change against the documentation, then bring their findings together in one answer.
 
 ## What you can do
 
-- **Configure agents.** Each project starts with a Main Agent. Add subagents and choose their models, instructions, Skills, tools and knowledge collections.
-- **Chat and automate.** Use the built-in chat, call agents over HTTP or through the OpenAI-compatible `/v1/chat/completions` endpoint, and run workflows from the project interface. Review execution history in Cavitate.
-- **Connect MCP clients.** Group local stdio servers and remote HTTP servers under one project URL. Cavitate routes tool calls, resource reads and prompt requests to their source.
-- **Control tool access.** Assign MCP tools and approved CLI operations to agents. Configure working-directory rules and attach Skills and searchable local documents. Docker is required for Skill script execution.
-- **Manage access and storage.** Use project credentials for MCP and separate administrator access for the web interface and management API. SQLite is the default, with optional PostgreSQL for operational storage.
+- **Build a team.** Give each agent its own model, instructions, personality (SOUL.md), Skills and private memory. Keep decisions and progress updates in [shared team memory](docs/website/en/agent-packs.md).
+- **Give agents access to code and knowledge.** Choose folders, document collections and allowed CLI commands. With a language server installed, agents can use LSP to find symbol definitions and references.
+- **Automate tasks.** Run agents from chat, on a schedule or via the API, including the OpenAI-compatible `/v1/chat/completions` endpoint. Build multi-step workflows and review run history.
+- **Connect tools through MCP.** The gateway gives external clients one project URL for local stdio servers and remote HTTP servers. Choose which tools each agent can use.
+
+Cavitate uses SQLite by default and supports PostgreSQL for operational storage. Running Skill scripts requires Docker.
 
 ## Run from source
 
